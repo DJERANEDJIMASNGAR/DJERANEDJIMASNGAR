@@ -1,4 +1,4 @@
-# Bonjour, je suis Djimasngar Djerane 👋
+# Bonjour, je suis Djerane Djimasngar👋
 
 Étudiant en 3e année de **Développement d'Applications Web et Mobiles**, basé à N'Djamena (Tchad). Je conçois des applications web full-stack et je cherche des opportunités pour mettre mes compétences en pratique et progresser auprès d'une équipe.
 
