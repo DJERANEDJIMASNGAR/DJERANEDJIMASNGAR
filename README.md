@@ -1,4 +1,4 @@
-# Bonjour, je suis Djimasngar Djerane 👋
+# Bonjour, je suis Djerane  Djimasngar👋
 
 Développeur d'applications **web et mobile**, étudiant en 3e année à l'ENASTIC, basé à N'Djamena (Tchad). Je conçois des applications Android (Kotlin, Firebase, Google Maps SDK) et des applications web full-stack. Je suis aussi formateur en bureautique (Word, Excel, PowerPoint).
 
